@@ -6,7 +6,7 @@ A replication of *In-context Learning and Induction Heads* (Olsson et al., 2022)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/induction-heads-hausa/blob/main/Induction_Heads_Replication_Hausa.ipynb)
 
-📄 **Full write-up:** [LessWrong post link]
+ **Full write-up:** [LessWrong post link]
 
 ---
 
