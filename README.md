@@ -4,7 +4,7 @@
 
 A replication of *In-context Learning and Induction Heads* (Olsson et al., 2022) in GPT-2 small, extended to **Hausa**, a West African language spoken by tens of millions of people (mainly in northern Nigeria and Niger) that is rare in GPT-2's training data.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/induction-heads-hausa/blob/main/Induction_Heads_Replication_Hausa.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/festusisaac/induction-heads-hausa/blob/main/Induction_Heads_Replication_Hausa.ipynb)
 
  **Full write-up:** [LessWrong post link]
 
